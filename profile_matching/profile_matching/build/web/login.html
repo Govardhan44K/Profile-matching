@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Image -->
+        <div class="header-img">
+            <h1>INTEREST-BASED PROFILE MATCHER FOR SOCIAL NETWORKS USING THRESHOLD ANALYSIS</h1>
+        </div>
+
+        <!-- Navigation Bar -->
+        <div class="navbar">
+            <a href="Home.html">Home</a>
+            <a href="login.html">Login</a>
+            <a href="Register.html">Register</a>
+        </div>
+
+        <!-- Login Form Section -->
+        <div class="login-section">
+            <h2>Initiator/Responder Login</h2>
+            <form action="login.jsp" method="post">
+                <label for="username">UserName</label>
+                <input type="text" id="username" name="username" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+
+                <button type="submit" class="login-button">Login</button>
+                <button type="reset" class="clear-button">Clear</button>
+            </form>
+
+            <a href="Register.html" class="register-link">Before Login Create Profile Here?</a>
+        </div>
+    </div>
+</body>
+</html>

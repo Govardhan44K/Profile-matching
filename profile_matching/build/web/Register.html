@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Page</title>
+    <link rel="stylesheet" href="Register.css">
+</head>
+<body>
+    <!-- Container for Page Content -->
+    <div class="container">
+        <!-- Header Image -->
+        <div class="header-img">
+            <h1>INTEREST-BASED PROFILE MATCHER FOR SOCIAL NETWORKS USING THRESHOLD ANALYSIS</h1>
+        </div>
+
+        <!-- Navigation Bar -->
+        <div class="navbar">
+            <a href="Home.html">Home</a>
+            <a href="login.html">Login</a>
+            <a href="Register.html">Register</a>
+        </div>
+
+        <!-- Registration Form Section -->
+        <div class="form-section">
+            <h2>Create Initiator / Responder Here</h2>
+            <form action="register.jsp" method="post">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" required>
+
+                <label for="email">Email ID</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+
+                <label for="mobile">Mobile No</label>
+                <input type="tel" id="mobile" name="mobile" required>
+
+                <label>Gender</label>
+                <div class="gender-options" id="gender">
+                    <input type="radio" id="male" name="gender" value="male" required>
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+                    <input type="radio" id="others" name="gender" value="others">
+                    <label for="others">Others</label>
+
+                </div>
+
+                <label for="dob">Date of Birth</label>
+                <input type="date" id="dob" name="dob" required>
+
+                <label for="occupation">Occupation</label>
+                <input type="text" id="occupation" name="occupation" required>
+
+                <div class="multi-select-container">
+                    <label for="language" >Languages Known</label>
+<select id="language" name="languageOptions" multiple style="width: 200px; height: 40px; font-size: 14px; text-align: center">
+  <option value="English">English</option>
+  <option value="Telugu">Telugu</option>
+  <option value="Hindi">Hindi</option>
+  <option value="Tamil">Tamil</option>
+  <option value="Malayalam">Malayalam</option>
+  <option value="Kannada">Kannada</option>
+  <option value="Urdu">Urdu</option>
+  <option value="Bengali">Bengali</option>
+</select>
+        </div>
+
+                <label for="location">Location</label>
+                <input type="text" id="location" name="location" required>
+
+                <label>Hobbies/Interests</label>
+                
+<div class="multi-select-container">
+<label for="technical">Technical</label>
+<select id="technical" name="technicalOptions" multiple style="width: 200px; height: 40px; font-size: 14px; text-align: center">
+  <option value="c">C</option>
+  <option value="python">Python</option>
+  <option value="java">Java</option>
+  <option value="c++">C++</option>
+  <option value="artificialIntelligence">Artificial Intelligence</option>
+  <option value="web">Web Development</option>
+  <option value="sql">SQL</option>
+  <option value="robotics">Robotics</option>
+</select>
+        </div>
+
+
+<div class="multi-select-container">
+<label for="sports">Sports</label>
+<select id="sports" name="sportsOptions" multiple style="width: 200px; height: 40px; font-size: 14px; text-align: center">
+  <option value="cricket">Cricket</option>
+  <option value="football">Football</option>
+  <option value="hockey">Hockey</option>
+  <option value="volleyball">Volleyball</option>   
+  <option value="basketball">Basketball</option>
+  <option value="athletics">Athletics</option>
+  <option value="gym">Gym</option>   
+  <option value="videogames">Video Games</option>
+</select>
+</div>
+
+<div class="multi-select-container">
+<label for="movies">Movies</label>
+<select id="movies" name="movieOptions" multiple style="width: 200px; height: 40px; font-size: 14px; text-align: center">
+  <option value="webseries">Webseries</option>
+  <option value="kdramas">K-Dramas</option>
+  <option value="anime">Anime</option>
+  <option value="horror">Horror</option>
+  <option value="action">Action</option>
+  <option value="drama">Drama</option>
+  <option value="sciencefiction">Science Fiction</option>
+  <option value="thriller">Thriller</option>
+  <option value="romance">Romance</option>
+  <option value="comedy">Comedy</option>
+  <option value="adventure">Adventure</option>   
+  <option value="fantasy">Fantasy</option>
+</select>
+</div>
+
+
+  
+<div class="multi-select-container">
+<label for="travel">Travel</label>
+<select id="travel" name="travelOptions" multiple style="width: 200px; height: 40px; font-size: 14px; text-align: center">
+  <option value="AncientMonuments">Ancient Monuments</option>
+  <option value="Waterfalls">Waterfalls</option>
+  <option value="HillyRegions">Hilly Regions</option>
+  <option value="Beach">Beach</option>
+  <option value="Cultural">Cultural</option>
+  <option value="Wildlife">Wildlife</option>
+  <option value="Pilgrims">Pilgrims</option>
+  <option value="Agritourism">Agritourism</option>
+  <option value="Wonders">Wonders</option>
+</select>
+</div>
+  
+
+<div class="multi-select-container">
+<label for="reading">Reading</label>
+<select id="reading" name="readingOptions" multiple style="width: 200px; height: 40px; font-size: 14px; text-align: center">
+  <option value="articles">Articles</option>
+  <option value="comics">Comics</option>
+  <option value="novels">Novels</option>
+  <option value="historical">Historical</option>
+  <option value="manga">Manga</option>
+  <option value="blogs">Blogs</option>
+  <option value="currentAffairs">Current Affairs</option>
+</select>
+</div>
+
+<div class="multi-select-container">
+<label for="photography">Photography</label>
+<select id="photography" name="photographyOptions" multiple style="width: 200px; height: 40px; font-size: 14px; text-align: center">
+  <option value="wildlife">Wildlife</option>
+  <option value="monuments">Monuments</option>
+  <option value="macro">Macro</option>
+  <option value="astro">Astro</option>
+  <option value="food">Food</option>
+  <option value="fashion">Fashion</option>
+  <option value="portrait">Portrait</option>
+</select>
+</div>
+
+<div class="multi-select-container">
+<label for="drawing">Drawing</label>
+<select id="drawing" name="drawingOptions" multiple style="width: 200px; height: 40px; font-size: 14px; text-align: center">
+  <option value="pencilArts">Pencil Arts</option>
+  <option value="realistic">Realistic</option>
+  <option value="paintings">Paintings</option>
+  <option value="stickerArts">Sticker Arts</option>
+  <option value="shading">Shading</option>
+  <option value="lineArts">Line Arts</option>
+</select>
+</div>
+<div class="multi-select-container">
+    <label for="dance">Dance</label>
+<select id="dance" name="danceOptions" multiple style="width: 200px; height: 40px; font-size: 14px; text-align: center">
+  <option value="classical">Classical</option>
+  <option value="folk">Folk</option>
+  <option value="mass">Mass</option>
+  <option value="modern">Modern</option>
+</select>
+        </div>
+  <div class="multi-select-container">
+    <label for="collections">Collections</label>
+<select id="collections" name="collectionsOptions" multiple style="width: 200px; height: 40px; font-size: 14px; text-align: center">
+  <option value="coins">Coins</option>
+  <option value="stamps">Stamps</option>
+  <option value="currency">Currency</option>
+  <option value="arts">Arts</option>
+</select>
+  </div>
+
+<div class="multi-select-container">
+    <label for="foodie">Foodie</label>
+    <select id="foodie" name="foodieOptions" multiple style="width: 200px; height: 40px; font-size: 14px; text-align: center">
+        <option value="Cooking">Cooking</option>
+        <option value="Seafood">Seafood</option>
+        <option value="vegetarian">Vegetarian</option>
+        <option value="veagon">Vegan</option>
+        <option value="Biryani">Biryani</option>
+        <option value="sweets">Sweets</option>
+        <option value="fastfood">Fast Food</option>
+    </select>
+    
+</div>
+
+                <button type="submit" class="register-button">Register and Continue</button>
+                <button type="reset" class="clear-button">Clear</button>
+            </form>
+        </div>
+    </div>
+</body>
+    
+</html>

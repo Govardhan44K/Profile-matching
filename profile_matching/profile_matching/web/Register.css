@@ -1,0 +1,211 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-image: url("Bg1.jpg");
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: fit-content;
+}
+
+/* Header Image with Heading */
+.header-img {
+    width: 100%;
+    height: 120px;
+    background: url("Bg1.jpg") no-repeat center center/cover;
+    position: relative;
+    text-align: center;
+    
+}
+
+.header-img h1 {
+    color: white;
+    font-size: 24px;
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 10px 20px;
+    border-radius: 4px;
+    text-align: center;
+    
+    width: 100%;
+    bottom: 10px;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: center;
+    background-color: #4d783e;
+}
+
+.navbar a {
+    color: white;
+    padding: 8px 15px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.navbar a:hover {
+    background-color: #36572a;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 500px;
+    background-color: black;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+
+/* Form Section */
+.form-section {
+    padding: 20px;
+    text-align: center;
+}
+
+.form-section h2 {
+    color: #ffcc00;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+/* Form Styling */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+label {
+    width: 100%;
+    max-width: 400px;
+    font-size: 14px;
+    color: #ffffff;
+    margin-bottom: 5px;
+    text-align: left;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="date"] {
+    width: 100%;
+    max-width: 400px;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.gender-options {
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.gender-options label {
+    font-size: 14px;
+    color: #ffffff;
+}
+
+button {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.register-button {
+    background-color: #333333;
+    color: #ffffff;
+}
+
+.register-button:hover {
+    background-color: #555555;
+}
+
+.clear-button {
+    background-color: #666666;
+    color: #ffffff;
+}
+
+.clear-button:hover {
+    background-color: #888888;
+}
+
+
+.multi-select-container1 {
+    position: relative;
+    width: 200px;
+    font-family: Arial, sans-serif;
+    align-items: flex-start;
+    
+}
+
+.multi-select-container1 label
+{
+    justify-content:center;
+    align-items: center;
+}
+
+
+
+#selected-options {
+    font-size: 14px;
+}
+
+#clear-selection {
+    border: none;
+    background: none;
+    color: #888;
+    cursor: pointer;
+    display: none;
+}
+
+/* Style for the container to align content to the left */
+.multi-select-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-left: 20px; /* Adjust this value to control left alignment */
+  padding-right: 20px;
+}
+
+/* Style for labels */
+.multi-select-container label {
+  font-size: 20px; /* Adjust for desired text size */
+  margin-bottom: 5px; /* Space between the label and list box */
+  text-align: center; /* Center the text inside the label */
+}
+
+/* Style for list boxes */
+.multi-select-container select {
+  width: 500px; /* Adjust width as needed */
+  height: 40px; /* Adjust height as needed */
+  font-size: 24px; /* Adjust font size inside the list box */
+  margin-bottom: 15px; /* Space between list boxes */
+}
+
+
+
+
+
+
+
